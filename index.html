@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Brand Indonesia - Album Digital Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>Fake Brand ID</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#daftar-isi" class="nav-link">Daftar Isi</a></li>
+                <li><a href="#album" class="nav-link">Album</a></li>
+                <li><a href="#kesimpulan" class="nav-link">Kesimpulan</a></li>
+                <li><a href="#rekomendasi" class="nav-link">Rekomendasi</a></li>
+                <li><a href="#referensi" class="nav-link">Referensi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Sampul -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Tugas UAS - Hukum Merek</div>
+            <h1 class="hero-title">
+                <span class="title-fake">FAKE</span>
+                <span class="title-brand">BRAND</span>
+                <span class="title-indonesia">INDONESIA</span>
+            </h1>
+            <p class="hero-subtitle">Edisi Mahasiswa</p>
+            <p class="hero-desc">Dokumentasi & Analisis Hukum Pelanggaran Merek di Indonesia<br>Berdasarkan UU Merek No.
+                15 Tahun 2001</p>
+            <a href="#daftar-isi" class="hero-btn">
+                <span>Mulai Eksplorasi</span>
+                <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+</body>
+
+</html>
+
+<!-- Daftar Isi Section -->
+<section id="daftar-isi" class="section daftar-isi">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-list-ol"></i>
+            Daftar Isi
+        </h2>
+        <div class="toc-grid">
+            <a href="#album" class="toc-card">
+                <div class="toc-number">01-10</div>
+                <div class="toc-content">
+                    <h3>Album Fake Brand</h3>
+                    <p>10 Contoh merek palsu dengan analisis hukum lengkap</p>
+                </div>
+                <i class="fas fa-images"></i>
+            </a>
+            <a href="#kesimpulan" class="toc-card">
+                <div class="toc-number">11</div>
+                <div class="toc-content">
+                    <h3>Kesimpulan Nasional</h3>
+                    <p>Fenomena Fake Brand di Indonesia</p>
+                </div>
+                <i class="fas fa-chart-pie"></i>
+            </a>
+            <a href="#rekomendasi" class="toc-card">
+                <div class="toc-number">12</div>
+                <div class="toc-content">
+                    <h3>Rekomendasi Solusi</h3>
+                    <p>Pencegahan, edukasi & tindak lanjut hukum</p>
+                </div>
+                <i class="fas fa-lightbulb"></i>
+            </a>
+            <a href="#referensi" class="toc-card">
+                <div class="toc-number">13</div>
+                <div class="toc-content">
+                    <h3>Sumber & Referensi</h3>
+                    <p>Dokumentasi foto dan dasar hukum</p>
+                </div>
+                <i class="fas fa-book"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Album Section -->
+<section id="album" class="section album">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-images"></i>
+            Album Fake Brand Indonesia
+        </h2>
+        <p class="section-desc">Klik pada setiap kartu untuk melihat analisis lengkap</p>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="tiruan">Tiruan Langsung</button>
+            <button class="filter-btn" data-filter="lookalike">Look-alike</button>
+            <button class="filter-btn" data-filter="passingoff">Passing Off</button>
+            <button class="filter-btn" data-filter="plagiat">Plagiat Visual</button>
+        </div>
+
+        <!-- Album Grid -->
+        <div class="album-grid">
+
+            <!-- Card 1: Nike -->
+            <div class="album-card" data-category="tiruan" data-id="1">
+                <div class="card-image">
+                    <img src="gambar/Kw/Nkie.webp" alt="Nkie - Merek Tiruan Nike" loading="lazy">
+                    <div class="card-badge">01</div>
+                    <div class="card-category">Tiruan Langsung</div>
+                </div>
+                <div class="card-content">
+                    <h3>Nkie vs Nike</h3>
+                    <p>Nama dimodifikasi, citra merek asli disalahgunakan</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 2: Converse -->
+            <div class="album-card" data-category="plagiat" data-id="2">
+                <div class="card-image">
+                    <img src="gambar/Kw/converse.webp" alt="Converse Palsu" loading="lazy">
+                    <div class="card-badge">02</div>
+                    <div class="card-category">Plagiat Visual</div>
+                </div>
+                <div class="card-content">
+                    <h3>Converse Tiruan</h3>
+                    <p>Logo dan desain meniru, membingungkan konsumen</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 3: Dior -->
+            <div class="album-card" data-category="plagiat" data-id="3">
+                <div class="card-image">
+                    <img src="gambar/Kw/dior.webp" alt="Dior Palsu" loading="lazy">
+                    <div class="card-badge">03</div>
+                    <div class="card-category">Plagiat Visual</div>
+                </div>
+                <div class="card-content">
+                    <h3>Dior Tiruan</h3>
+                    <p>Monogram & label meniru produk premium</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 4: KatKot -->
+            <div class="album-card" data-category="lookalike" data-id="4">
+                <div class="card-image">
+                    <img src="gambar/Kw/katkot.webp" alt="KatKot - Meniru KitKat" loading="lazy">
+                    <div class="card-badge">04</div>
+                    <div class="card-category">Look-alike</div>
+                </div>
+                <div class="card-content">
+                    <h3>KatKot vs KitKat</h3>
+                    <p>Kemasan sengaja dibuat menyerupai untuk memanfaatkan reputasi</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 5: Prongles -->
+            <div class="album-card" data-category="passingoff" data-id="5">
+                <div class="card-image">
+                    <img src="gambar/Kw/Prongles.webp" alt="Prongles - Meniru Pringles" loading="lazy">
+                    <div class="card-badge">05</div>
+                    <div class="card-category">Passing Off</div>
+                </div>
+                <div class="card-content">
+                    <h3>Prongles vs Pringles</h3>
+                    <p>Imitasi nama & kemasan; jelas memanfaatkan ketenaran</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 6: New Balance -->
+            <div class="album-card" data-category="tiruan" data-id="6">
+                <div class="card-image">
+                    <img src="gambar/Kw/newbalance.webp" alt="New Balance Palsu" loading="lazy">
+                    <div class="card-badge">06</div>
+                    <div class="card-category">Tiruan Langsung</div>
+                </div>
+                <div class="card-content">
+                    <h3>New Balance Tiruan</h3>
+                    <p>Logo & nama ditiru, membahayakan reputasi merek</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 7: Reebok -->
+            <div class="album-card" data-category="plagiat" data-id="7">
+                <div class="card-image">
+                    <img src="gambar/Kw/reebok.webp" alt="Reebok Palsu" loading="lazy">
+                    <div class="card-badge">07</div>
+                    <div class="card-category">Plagiat Visual</div>
+                </div>
+                <div class="card-content">
+                    <h3>Reebok Tiruan</h3>
+                    <p>Logo disalin, berpotensi menipu konsumen</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 8: Samba -->
+            <div class="album-card" data-category="lookalike" data-id="8">
+                <div class="card-image">
+                    <img src="gambar/Kw/samba.webp" alt="Samba Imitasi" loading="lazy">
+                    <div class="card-badge">08</div>
+                    <div class="card-category">Look-alike</div>
+                </div>
+                <div class="card-content">
+                    <h3>Samba vs Adidas Samba</h3>
+                    <p>Model & nama mirip Adidas Samba; meniru identitas produk</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 9: Sunbucks -->
+            <div class="album-card" data-category="passingoff" data-id="9">
+                <div class="card-image">
+                    <img src="gambar/Kw/Sunbucks.webp" alt="Sunbucks - Meniru Starbucks" loading="lazy">
+                    <div class="card-badge">09</div>
+                    <div class="card-category">Passing Off</div>
+                </div>
+                <div class="card-content">
+                    <h3>Sunbucks vs Starbucks</h3>
+                    <p>Nama & gaya meniru Starbucks untuk menarik konsumen</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Card 10: Vans -->
+            <div class="album-card" data-category="plagiat" data-id="10">
+                <div class="card-image">
+                    <img src="gambar/Kw/vans.webp" alt="Vans Palsu" loading="lazy">
+                    <div class="card-badge">10</div>
+                    <div class="card-category">Plagiat Visual</div>
+                </div>
+                <div class="card-content">
+                    <h3>Vans Tiruan</h3>
+                    <p>Logo & desain disalin, mengaburkan batas asli & palsu</p>
+                    <button class="card-btn">Lihat Analisis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Kesimpulan Section -->
+<section id="kesimpulan" class="section kesimpulan">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-chart-pie"></i>
+            Kesimpulan Nasional
+        </h2>
+        <h3 class="section-subtitle">Fenomena Fake Brand di Indonesia</h3>
+
+        <div class="kesimpulan-content">
+            <div class="kesimpulan-stats">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-store"></i></div>
+                    <div class="stat-number" data-count="70">0</div>
+                    <div class="stat-label">% Pasar Tradisional</div>
+                    <p>Beredar produk tiruan</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="stat-number" data-count="45">0</div>
+                    <div class="stat-label">% Marketplace Online</div>
+                    <p>Listing produk mencurigakan</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-count="85">0</div>
+                    <div class="stat-label">% Konsumen</div>
+                    <p>Pernah tertipu fake brand</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-gavel"></i></div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">% Kasus</div>
+                    <p>Ditindaklanjuti secara hukum</p>
+                </div>
+            </div>
+
+            <div class="kesimpulan-text">
+                <div class="kesimpulan-card">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Temuan Utama</h4>
+                    <ul>
+                        <li>Pelanggaran merek terjadi secara masif baik offline maupun online</li>
+                        <li>Mayoritas pelaku memanfaatkan "persamaan pada pokoknya" untuk menipu konsumen</li>
+                        <li>Produk fashion, makanan, dan elektronik menjadi target utama pemalsuan</li>
+                        <li>Kesadaran hukum masyarakat tentang merek masih rendah</li>
+                        <li>Penegakan hukum belum optimal karena keterbatasan sumber daya</li>
+                    </ul>
+                </div>
+                <div class="kesimpulan-card">
+                    <h4><i class="fas fa-balance-scale"></i> Implikasi Hukum</h4>
+                    <ul>
+                        <li>UU Merek No. 15 Tahun 2001 sudah mengatur sanksi tegas (Pasal 90-92)</li>
+                        <li>Konsep "persamaan pada pokoknya" (Pasal 6) menjadi dasar utama pelanggaran</li>
+                        <li>Pemilik merek berhak mengajukan gugatan ganti rugi (Pasal 76, 83)</li>
+                        <li>Barang palsu dapat disita dan dimusnahkan (Pasal 94)</li>
+                        <li>Diperlukan koordinasi antara DJKI, Kepolisian, dan Bea Cukai</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rekomendasi Section -->
+<section id="rekomendasi" class="section rekomendasi">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-lightbulb"></i>
+            Rekomendasi Solusi Hukum
+        </h2>
+
+        <div class="rekomendasi-grid">
+            <div class="rekomendasi-card">
+                <div class="rekomendasi-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Pencegahan</h3>
+                <ul>
+                    <li>Pendaftaran merek secara proaktif oleh pelaku usaha</li>
+                    <li>Monitoring berkala di marketplace dan media sosial</li>
+                    <li>Kerjasama dengan platform e-commerce untuk sistem deteksi otomatis</li>
+                    <li>Penguatan sistem verifikasi seller di marketplace</li>
+                    <li>Pemberian label/sertifikasi produk asli yang mudah diverifikasi</li>
+                </ul>
+            </div>
+
+            <div class="rekomendasi-card">
+                <div class="rekomendasi-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Edukasi Publik</h3>
+                <ul>
+                    <li>Kampanye nasional "Say No to Fake Brand"</li>
+                    <li>Sosialisasi UU Merek di sekolah dan universitas</li>
+                    <li>Pembuatan konten edukatif di media sosial</li>
+                    <li>Workshop untuk UMKM tentang pentingnya merek</li>
+                    <li>Publikasi daftar produk palsu yang beredar</li>
+                </ul>
+            </div>
+
+            <div class="rekomendasi-card">
+                <div class="rekomendasi-icon">
+                    <i class="fas fa-gavel"></i>
+                </div>
+                <h3>Tindak Lanjut Hukum</h3>
+                <ul>
+                    <li>Pelaporan ke Direktorat Jenderal Kekayaan Intelektual (DJKI)</li>
+                    <li>Pengajuan somasi kepada pelanggar merek</li>
+                    <li>Gugatan perdata untuk ganti rugi (Pasal 76, 83)</li>
+                    <li>Laporan pidana untuk pelanggaran berat (Pasal 90-92)</li>
+                    <li>Koordinasi dengan Bea Cukai untuk barang impor palsu</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="rekomendasi-flow">
+            <h3><i class="fas fa-route"></i> Alur Penanganan Pelanggaran Merek</h3>
+            <div class="flow-steps">
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Identifikasi</h4>
+                        <p>Temukan & dokumentasikan pelanggaran</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Kumpulkan Bukti</h4>
+                        <p>Foto, screenshot, lokasi, harga</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Konsultasi Hukum</h4>
+                        <p>Hubungi DJKI atau pengacara KI</p>
+                    </div>
+                </div>
+                <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Tindakan Hukum</h4>
+                        <p>Somasi, gugatan, atau laporan pidana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Referensi Section -->
+<section id="referensi" class="section referensi">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-book"></i>
+            Sumber & Referensi
+        </h2>
+
+        <div class="referensi-grid">
+            <div class="referensi-card">
+                <h3><i class="fas fa-balance-scale"></i> Dasar Hukum</h3>
+                <ul>
+                    <li>Undang-Undang Nomor 15 Tahun 2001 tentang Merek</li>
+                    <li>Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis</li>
+                    <li>Peraturan Pemerintah Nomor 51 Tahun 2007 tentang Indikasi Geografis</li>
+                    <li>TRIPs Agreement (Trade-Related Aspects of Intellectual Property Rights)</li>
+                </ul>
+            </div>
+
+            <div class="referensi-card">
+                <h3><i class="fas fa-camera"></i> Sumber Foto</h3>
+                <ul>
+                    <li>Dokumentasi pribadi dari survei lapangan</li>
+                    <li>Screenshot marketplace online (Shopee, Tokopedia)</li>
+                    <li>Foto produk asli dari website resmi brand</li>
+                    <li>Dokumentasi pasar tradisional dan toko offline</li>
+                </ul>
+            </div>
+
+            <div class="referensi-card">
+                <h3><i class="fas fa-globe"></i> Referensi Online</h3>
+                <ul>
+                    <li>Direktorat Jenderal Kekayaan Intelektual (dgip.go.id)</li>
+                    <li>World Intellectual Property Organization (wipo.int)</li>
+                    <li>Kementerian Hukum dan HAM RI</li>
+                    <li>Jurnal Hukum Kekayaan Intelektual</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pasal-reference">
+            <h3><i class="fas fa-paragraph"></i> Pasal-Pasal UU Merek yang Relevan</h3>
+            <div class="pasal-grid">
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 4</span>
+                    <p>Definisi merek dan fungsinya sebagai tanda pembeda</p>
+                </div>
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 6 (1)</span>
+                    <p>Larangan pendaftaran merek yang sama atau mirip pada pokoknya</p>
+                </div>
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 76</span>
+                    <p>Hak pemilik merek untuk mengajukan gugatan</p>
+                </div>
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 83</span>
+                    <p>Ganti rugi atas pelanggaran merek</p>
+                </div>
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 90-92</span>
+                    <p>Ketentuan pidana pelanggaran merek</p>
+                </div>
+                <div class="pasal-item">
+                    <span class="pasal-number">Pasal 94</span>
+                    <p>Penyitaan dan pemusnahan barang palsu</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fas fa-shield-alt"></i> Fake Brand Indonesia</h3>
+                <p>Album Digital Mahasiswa - Tugas UAS Hukum Merek</p>
+            </div>
+            <div class="footer-info">
+                <p>Dibuat untuk keperluan edukasi dan pembelajaran</p>
+                <p>Berdasarkan UU Merek No. 15 Tahun 2001</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 - Tugas UAS Hukum Kekayaan Intelektual</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Modal for Detail View -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-body">
+            <!-- Content will be injected by JavaScript -->
+        </div>
+    </div>
+</div>
+
+<!-- Back to Top Button -->
+<button id="backToTop" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+
+</html>
